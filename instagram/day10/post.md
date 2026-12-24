@@ -10,7 +10,7 @@ OK, 10 days in. Here's the ask 🙏
 Overlander is in beta on iPhone right now, and I need more people who actually wheel to drive it and tell me what's wrong.
 
 Here's what I promise:
-🆓 Always free to play, with 16 maps of our own
+🆓 Always free to play, with free maps included
 🪨 Real trails like Moab and the Rubicon in optional map packs, pay once and they're yours
 🚫 No ads, no subscriptions, no coin packs. Ever.
 💻 Mac version on the way
