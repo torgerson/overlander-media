@@ -7,7 +7,7 @@
 
 Sand Hollow, Utah. Real on top, my game below 🟠
 
-I matched photos people took out there to the same spots on my map. The cliffs and ledges come from survey data. The sand, bushes and sky are my version, and the lake gets cut short at the edge of my map.
+I matched photos people took out there to about the same spots on my map. The cliffs and ledges come from survey data. The sand, bushes and sky are my version, and the lake gets cut short at the edge of my map.
 
 Last slide is the whole map.
 
