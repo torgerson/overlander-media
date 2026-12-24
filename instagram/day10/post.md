@@ -7,17 +7,17 @@
 
 OK, 10 days in. Here's the ask 🙏
 
-Overlander is in testing on iPhone right now, and I need more people who actually wheel to drive it and tell me what's wrong.
+Overlander is in beta on iPhone right now, and I need more people who actually wheel to drive it and tell me what's wrong.
 
 Here's what I promise:
-🪨 Real trails: Moab, Sand Hollow, the Rubicon, Cerro Gordo, with more coming
-💵 Pay once. No ads, no subscriptions, no coin packs. Ever.
-🆓 First map free
+🆓 Always free to play, with 16 maps of our own
+🪨 Real trails like Moab and the Rubicon in optional map packs, pay once and they're yours
+🚫 No ads, no subscriptions, no coin packs. Ever.
 💻 Mac version on the way
 
-What I need from you: drive it, get stuck, and tell me straight what feels off. Every bit of feedback so far has changed something in the game.
+What I need from you: drive it, get stuck, and tell me straight what feels off. I read every note.
 
-Beta sign-up is in my bio. And if you know someone who'd love this, tag them 👇
+Beta sign-up is the link in my bio. And if you know someone who'd love this, tag them 👇
 
 ## Hashtags (5)
 
@@ -36,6 +36,8 @@ Beta sign-up is in my bio. And if you know someone who'd love this, tag them �
 - **"Tag someone" spreads it** to people who don't follow you yet.
 
 ## Notes
+
+- Caption updated 2026-12-23 for the free-to-play model (16 free maps, USA West is a paid pack). Bio link playoverlander.com has the beta sign-up.
 
 - **Check before posting:** "Every bit of feedback so far has changed something" assumes testers have been sending notes. If that's not true yet, change it to "I read every message."
 - Make sure the link in bio goes straight to the beta sign-up.
