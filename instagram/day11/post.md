@@ -6,7 +6,7 @@ Source: mini-challenge captures, Eagle Peak (free map). In the game on main; not
 ## Caption
 Eagle Peak is the free map everyone starts on. It's also hiding a few things. 👀
 
-Tucked off the main trails are short, hard side lines: a giant fallen tree you drive straight through, a creek that climbs to the foot of a waterfall, a rocky creek below a beaver dam.
+Tucked off the main trails are short, hard side lines: a giant fallen tree you drive straight through, a climb up a creek to the foot of a waterfall, a rocky ford below a beaver dam.
 
 Drive one from the first stones to the last and that rig keeps an upgrade the shop doesn't sell. It's yours, and it stays on that rig.
 
