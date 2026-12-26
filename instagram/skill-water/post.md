@@ -1,6 +1,6 @@
 # Why it works (Reel): how deep is too deep
 
-Post on: Wed 2026-12-30, 5:41 PM Pacific
+Post on: Mon 2026-12-28, 5:41 PM Pacific
 Format: Reel, reel.mp4 (1080x1920, 30 fps, silent: Jeff can add music in the app), cover.jpg
 Jeff asked for this series on 2026-12-26. The "How it works" part is an animation, the "In the game" part is the real game. Made with company/marketing/source/instagram/skill_reels in the overlander repo.
 
