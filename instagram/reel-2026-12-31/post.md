@@ -7,7 +7,7 @@ Style: funny. Made with company/marketing/source/instagram/daily_reels in the ov
 ## Caption
 Spotters: the only people who can say "you're good, you're good" and "STOP" in the same breath. 😅
 
-All of it was filmed on Eagle Peak, the free map in Overlander, the off-road game I'm building. That camper is really wedged in there, wheels spinning and all.
+All of it was filmed on Eagle Peak, the free map in Overlander, the off-road game I'm building. That camper did not have tons of room.
 
 What does your spotter always say?
 

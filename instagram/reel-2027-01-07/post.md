@@ -7,7 +7,7 @@ Style: funny. Made with company/marketing/source/instagram/daily_reels in the ov
 ## Caption
 Famous last words on the trail. Every one of these ends the same way. 😅
 
-It's all straight from Overlander, the off-road game I'm building: the deep ford and the creek climb are on Eagle Peak, the free map, and the red rock and the old mill are in the optional USA West pack.
+It's all straight from Overlander, the off-road game I'm building: the ford, the creek and the hollow tree are on Eagle Peak, the free map. The red rock is Moab, in the optional USA West pack.
 
 Which one have you said, and what happened next?
 
