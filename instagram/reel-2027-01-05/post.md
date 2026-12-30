@@ -7,7 +7,7 @@ Style: funny. Made with company/marketing/source/instagram/daily_reels in the ov
 ## Caption
 "Quick drive. Basically a road. Home by dark." 😇
 
-The pipe, the creek and the bridge are all on free maps in Overlander, the off-road game I'm building. The abandoned amusement park at dusk is Last Ride, in the optional Mini Maps Vol. 1 pack. Yes, there's a clown.
+The pipe and the creek are on Eagle Peak, the free map in Overlander, the off-road game I'm building. The rocks are on the Rubicon, in the optional USA West pack. The abandoned amusement park at dusk is Last Ride, in the optional Mini Maps Vol. 1 pack. Yes, there's a clown.
 
 What do you tell your family before a trip?
 

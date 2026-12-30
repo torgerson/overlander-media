@@ -7,7 +7,7 @@ Style: gameplay. Made with company/marketing/source/instagram/daily_reels in the
 ## Caption
 Five ways to get stuck, ranked from "give me a second" to complete silence in the rig. 😬
 
-Every one is real film from Overlander, the off-road game I'm building. The log, the boulder and the bridge are on free mini maps. The Rubicon and Cerro Gordo are in the optional USA West pack.
+Every one is real film from Overlander, the off-road game I'm building. The log, the boulder and the finish flag are on free mini maps. The Rubicon and Cerro Gordo are in the optional USA West pack.
 
 Which one gets you every time?
 
